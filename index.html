@@ -1,0 +1,486 @@
+---
+layout: presentation
+title: Pizza as a Service 2.0
+---
+
+<section data-background-color="#1a0a00">
+  <div style="text-align:center; padding: 20px;">
+    <div style="font-size:4em; margin-bottom:10px;">🍕</div>
+    <h1 style="font-size:2.2em; color:#ff6b35; font-weight:900; text-transform:uppercase; letter-spacing:2px; margin:0;">
+      Pizza as a Service
+    </h1>
+    <h2 style="font-size:1.3em; color:#ffd700; margin: 10px 0 20px 0; font-weight:400;">
+      2.0 — Modelos de Servicio en la Nube
+    </h2>
+    <hr style="border-color:#ff6b35; width:60%; margin:20px auto;">
+    <p style="color:#ccc; font-size:0.85em;">
+      Cloud Data Processing · Universidad del Caribe · 2025
+    </p>
+  </div>
+</section>
+
+<!-- ================================ -->
+<!-- SLIDE: ¿Qué es PaaS 2.0? -->
+<!-- ================================ -->
+<section data-background-color="#0d0d0d">
+  <h2 style="color:#ff6b35; font-size:1.6em;">¿Qué es Pizza as a Service 2.0?</h2>
+  <p style="color:#ddd; font-size:0.95em; line-height:1.7; margin-bottom:20px;">
+    Una <strong style="color:#ffd700;">analogía educativa</strong> que compara hacer/ordenar pizza
+    con los modelos de servicio en la nube para entender qué administra el 
+    <strong style="color:#ff6b35;">proveedor</strong> vs. qué administra el <strong style="color:#ff6b35;">usuario</strong>.
+  </p>
+  <div style="display:flex; gap:15px; justify-content:center; flex-wrap:wrap;">
+    <div style="background:#1e1e1e; border-left:4px solid #ff6b35; padding:12px 18px; border-radius:6px; min-width:120px;">
+      <div style="font-size:1.6em;">🏠</div>
+      <div style="color:#fff; font-size:0.8em; margin-top:5px;">On-Premises</div>
+    </div>
+    <div style="background:#1e1e1e; border-left:4px solid #ffd700; padding:12px 18px; border-radius:6px; min-width:120px;">
+      <div style="font-size:1.6em;">🖥️</div>
+      <div style="color:#fff; font-size:0.8em; margin-top:5px;">IaaS</div>
+    </div>
+    <div style="background:#1e1e1e; border-left:4px solid #4ecdc4; padding:12px 18px; border-radius:6px; min-width:120px;">
+      <div style="font-size:1.6em;">⚙️</div>
+      <div style="color:#fff; font-size:0.8em; margin-top:5px;">PaaS</div>
+    </div>
+    <div style="background:#1e1e1e; border-left:4px solid #a8edea; padding:12px 18px; border-radius:6px; min-width:120px;">
+      <div style="font-size:1.6em;">☁️</div>
+      <div style="color:#fff; font-size:0.8em; margin-top:5px;">SaaS</div>
+    </div>
+    <div style="background:#1e1e1e; border-left:4px solid #c3cfe2; padding:12px 18px; border-radius:6px; min-width:120px;">
+      <div style="font-size:1.6em;">🍽️</div>
+      <div style="color:#fff; font-size:0.8em; margin-top:5px;">Serverless</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================ -->
+<!-- SLIDE: La Tabla Comparativa -->
+<!-- ================================ -->
+<section data-background-color="#111">
+  <h2 style="color:#ff6b35; font-size:1.4em; margin-bottom:15px;">🍕 La Analogía de la Pizza</h2>
+  <table style="width:100%; font-size:0.7em; border-collapse:collapse;">
+    <thead>
+      <tr style="background:#ff6b35; color:#000;">
+        <th style="padding:8px; text-align:left;">Modelo</th>
+        <th style="padding:8px; text-align:center;">Ingredientes</th>
+        <th style="padding:8px; text-align:center;">Cocina</th>
+        <th style="padding:8px; text-align:center;">Hornear</th>
+        <th style="padding:8px; text-align:center;">Mesa</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr style="background:#1a1a1a; color:#ddd;">
+        <td style="padding:8px; color:#ffd700; font-weight:bold;">🏠 On-Premises</td>
+        <td style="padding:8px; text-align:center;">Tú 👤</td>
+        <td style="padding:8px; text-align:center;">Tú 👤</td>
+        <td style="padding:8px; text-align:center;">Tú 👤</td>
+        <td style="padding:8px; text-align:center;">Tú 👤</td>
+      </tr>
+      <tr style="background:#222; color:#ddd;">
+        <td style="padding:8px; color:#ffd700; font-weight:bold;">🖥️ IaaS</td>
+        <td style="padding:8px; text-align:center;">Tú 👤</td>
+        <td style="padding:8px; text-align:center;">Tú 👤</td>
+        <td style="padding:8px; text-align:center;">Proveedor ☁️</td>
+        <td style="padding:8px; text-align:center;">Proveedor ☁️</td>
+      </tr>
+      <tr style="background:#1a1a1a; color:#ddd;">
+        <td style="padding:8px; color:#ffd700; font-weight:bold;">⚙️ PaaS</td>
+        <td style="padding:8px; text-align:center;">Tú 👤</td>
+        <td style="padding:8px; text-align:center;">Proveedor ☁️</td>
+        <td style="padding:8px; text-align:center;">Proveedor ☁️</td>
+        <td style="padding:8px; text-align:center;">Proveedor ☁️</td>
+      </tr>
+      <tr style="background:#222; color:#ddd;">
+        <td style="padding:8px; color:#ffd700; font-weight:bold;">☁️ SaaS</td>
+        <td style="padding:8px; text-align:center;">Proveedor ☁️</td>
+        <td style="padding:8px; text-align:center;">Proveedor ☁️</td>
+        <td style="padding:8px; text-align:center;">Proveedor ☁️</td>
+        <td style="padding:8px; text-align:center;">Proveedor ☁️</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="color:#888; font-size:0.65em; margin-top:15px; font-style:italic;">
+    ☁️ Proveedor = gestionado por el proveedor cloud · 👤 Tú = gestionado por el usuario
+  </p>
+</section>
+
+<!-- ================================ -->
+<!-- SLIDE: On-Premises -->
+<!-- ================================ -->
+<section data-background-color="#0a0a1a">
+  <section>
+    <div style="display:flex; align-items:center; gap:30px; justify-content:center;">
+      <div style="font-size:5em;">🏠</div>
+      <div>
+        <h2 style="color:#c3cfe2; margin:0; font-size:1.8em;">On-Premises</h2>
+        <p style="color:#888; margin:5px 0 0 0; font-style:italic;">"Haces la pizza desde cero en tu casa"</p>
+      </div>
+    </div>
+    <hr style="border-color:#c3cfe2; width:50%; margin:20px auto;">
+    <p style="color:#ccc; font-size:0.85em; line-height:1.7; text-align:center; max-width:700px; margin:0 auto;">
+      Tú gestionas <strong style="color:#c3cfe2;">todo</strong>: hardware, red, almacenamiento, 
+      sistema operativo, middleware, datos y aplicaciones. Control total, responsabilidad total.
+    </p>
+    <p style="color:#ffd700; font-size:0.8em; margin-top:15px; text-align:center;">
+      ⬇️ Navega para ver detalles
+    </p>
+  </section>
+  <section>
+    <h3 style="color:#c3cfe2;">On-Premises — Ventajas y Desventajas</h3>
+    <div style="display:flex; gap:20px;">
+      <div style="flex:1; background:#0d1b0d; border:1px solid #2d6a2d; border-radius:8px; padding:15px;">
+        <h4 style="color:#4caf50; margin-top:0;">✅ Ventajas</h4>
+        <ul style="color:#ccc; font-size:0.78em; line-height:1.8; padding-left:18px;">
+          <li>Control total sobre datos y seguridad</li>
+          <li>Personalización sin límites</li>
+          <li>Sin costos de suscripción mensual</li>
+          <li>Cumplimiento normativo estricto</li>
+        </ul>
+      </div>
+      <div style="flex:1; background:#1b0d0d; border:1px solid #6a2d2d; border-radius:8px; padding:15px;">
+        <h4 style="color:#f44336; margin-top:0;">❌ Desventajas</h4>
+        <ul style="color:#ccc; font-size:0.78em; line-height:1.8; padding-left:18px;">
+          <li>Alto costo inicial (CAPEX)</li>
+          <li>Requiere equipo IT especializado</li>
+          <li>Escalabilidad limitada y lenta</li>
+          <li>Mantenimiento físico complejo</li>
+        </ul>
+      </div>
+    </div>
+    <div style="background:#1a1a2e; border-radius:8px; padding:12px; margin-top:15px;">
+      <p style="color:#a0a8d8; font-size:0.78em; margin:0;"><strong style="color:#c3cfe2;">📌 Casos de uso:</strong> Bancos, gobiernos, industrias con datos sensibles (salud, defensa). Empresas con regulaciones estrictas de privacidad.</p>
+    </div>
+  </section>
+</section>
+
+<!-- ================================ -->
+<!-- SLIDE: IaaS -->
+<!-- ================================ -->
+<section data-background-color="#0a1a0a">
+  <section>
+    <div style="display:flex; align-items:center; gap:30px; justify-content:center;">
+      <div style="font-size:5em;">🖥️</div>
+      <div>
+        <h2 style="color:#ffd700; margin:0; font-size:1.8em;">IaaS</h2>
+        <p style="color:#888; margin:5px 0 0 0; font-style:italic;">Infrastructure as a Service</p>
+        <p style="color:#666; margin:3px 0 0 0; font-size:0.8em;">"Rentas el horno y la cocina, pones tus propios ingredientes"</p>
+      </div>
+    </div>
+    <hr style="border-color:#ffd700; width:50%; margin:20px auto;">
+    <p style="color:#ccc; font-size:0.85em; line-height:1.7; text-align:center; max-width:700px; margin:0 auto;">
+      El proveedor gestiona la <strong style="color:#ffd700;">infraestructura física</strong> (servidores, redes, virtualización).
+      El usuario gestiona SO, middleware, datos y aplicaciones.
+    </p>
+    <p style="color:#ffd700; font-size:0.8em; margin-top:15px; text-align:center;">⬇️ Navega para ver detalles</p>
+  </section>
+  <section>
+    <h3 style="color:#ffd700;">IaaS — Ventajas y Desventajas</h3>
+    <div style="display:flex; gap:20px;">
+      <div style="flex:1; background:#0d1b0d; border:1px solid #2d6a2d; border-radius:8px; padding:15px;">
+        <h4 style="color:#4caf50; margin-top:0;">✅ Ventajas</h4>
+        <ul style="color:#ccc; font-size:0.78em; line-height:1.8; padding-left:18px;">
+          <li>Escalabilidad rápida de recursos</li>
+          <li>Pago por uso (OPEX)</li>
+          <li>Alta flexibilidad y control del SO</li>
+          <li>Reduces costos de hardware físico</li>
+        </ul>
+      </div>
+      <div style="flex:1; background:#1b0d0d; border:1px solid #6a2d2d; border-radius:8px; padding:15px;">
+        <h4 style="color:#f44336; margin-top:0;">❌ Desventajas</h4>
+        <ul style="color:#ccc; font-size:0.78em; line-height:1.8; padding-left:18px;">
+          <li>Aún requiere gestión técnica</li>
+          <li>Seguridad compartida (responsabilidad)</li>
+          <li>Curva de aprendizaje alta</li>
+          <li>Puede ser costoso sin optimización</li>
+        </ul>
+      </div>
+    </div>
+    <div style="background:#1a2a0d; border-radius:8px; padding:12px; margin-top:15px;">
+      <p style="color:#b8d48c; font-size:0.78em; margin:0;"><strong style="color:#ffd700;">📌 Casos de uso:</strong> Startups que necesitan escalar rápido, empresas de e-commerce con tráfico variable, ambientes de desarrollo y pruebas.</p>
+      <p style="color:#b8d48c; font-size:0.78em; margin:8px 0 0 0;"><strong style="color:#ffd700;">💡 Ejemplos:</strong> AWS EC2, Google Compute Engine, Azure Virtual Machines, DigitalOcean Droplets.</p>
+    </div>
+  </section>
+</section>
+
+<!-- ================================ -->
+<!-- SLIDE: PaaS -->
+<!-- ================================ -->
+<section data-background-color="#0a0a1f">
+  <section>
+    <div style="display:flex; align-items:center; gap:30px; justify-content:center;">
+      <div style="font-size:5em;">⚙️</div>
+      <div>
+        <h2 style="color:#4ecdc4; margin:0; font-size:1.8em;">PaaS</h2>
+        <p style="color:#888; margin:5px 0 0 0; font-style:italic;">Platform as a Service</p>
+        <p style="color:#666; margin:3px 0 0 0; font-size:0.8em;">"Llevas tus ingredientes, el restaurante hace todo lo demás"</p>
+      </div>
+    </div>
+    <hr style="border-color:#4ecdc4; width:50%; margin:20px auto;">
+    <p style="color:#ccc; font-size:0.85em; line-height:1.7; text-align:center; max-width:700px; margin:0 auto;">
+      El proveedor gestiona infraestructura, SO y middleware. El usuario solo gestiona sus 
+      <strong style="color:#4ecdc4;">aplicaciones y datos</strong>. Enfocado en desarrollo.
+    </p>
+    <p style="color:#4ecdc4; font-size:0.8em; margin-top:15px; text-align:center;">⬇️ Navega para ver detalles</p>
+  </section>
+  <section>
+    <h3 style="color:#4ecdc4;">PaaS — Ventajas y Desventajas</h3>
+    <div style="display:flex; gap:20px;">
+      <div style="flex:1; background:#0d1b0d; border:1px solid #2d6a2d; border-radius:8px; padding:15px;">
+        <h4 style="color:#4caf50; margin-top:0;">✅ Ventajas</h4>
+        <ul style="color:#ccc; font-size:0.78em; line-height:1.8; padding-left:18px;">
+          <li>Acelera el ciclo de desarrollo</li>
+          <li>Sin gestión de infraestructura</li>
+          <li>Herramientas de CI/CD integradas</li>
+          <li>Fácil colaboración entre equipos</li>
+        </ul>
+      </div>
+      <div style="flex:1; background:#1b0d0d; border:1px solid #6a2d2d; border-radius:8px; padding:15px;">
+        <h4 style="color:#f44336; margin-top:0;">❌ Desventajas</h4>
+        <ul style="color:#ccc; font-size:0.78em; line-height:1.8; padding-left:18px;">
+          <li>Vendor lock-in (dependencia)</li>
+          <li>Menos control sobre el entorno</li>
+          <li>Limitaciones en personalización del SO</li>
+          <li>Posibles latencias de plataforma</li>
+        </ul>
+      </div>
+    </div>
+    <div style="background:#0d1a2a; border-radius:8px; padding:12px; margin-top:15px;">
+      <p style="color:#9ecfde; font-size:0.78em; margin:0;"><strong style="color:#4ecdc4;">📌 Casos de uso:</strong> Desarrollo de aplicaciones web y móviles, APIs REST, microservicios, analítica de datos.</p>
+      <p style="color:#9ecfde; font-size:0.78em; margin:8px 0 0 0;"><strong style="color:#4ecdc4;">💡 Ejemplos:</strong> Google App Engine, Heroku, AWS Elastic Beanstalk, Azure App Service, Render.</p>
+    </div>
+  </section>
+</section>
+
+<!-- ================================ -->
+<!-- SLIDE: SaaS -->
+<!-- ================================ -->
+<section data-background-color="#1f0a1f">
+  <section>
+    <div style="display:flex; align-items:center; gap:30px; justify-content:center;">
+      <div style="font-size:5em;">☁️</div>
+      <div>
+        <h2 style="color:#a8edea; margin:0; font-size:1.8em;">SaaS</h2>
+        <p style="color:#888; margin:5px 0 0 0; font-style:italic;">Software as a Service</p>
+        <p style="color:#666; margin:3px 0 0 0; font-size:0.8em;">"Pides pizza a domicilio, solo la comes tú"</p>
+      </div>
+    </div>
+    <hr style="border-color:#a8edea; width:50%; margin:20px auto;">
+    <p style="color:#ccc; font-size:0.85em; line-height:1.7; text-align:center; max-width:700px; margin:0 auto;">
+      El proveedor gestiona <strong style="color:#a8edea;">absolutamente todo</strong>. El usuario solo 
+      usa la aplicación a través de un navegador o app. Sin instalación ni configuración.
+    </p>
+    <p style="color:#a8edea; font-size:0.8em; margin-top:15px; text-align:center;">⬇️ Navega para ver detalles</p>
+  </section>
+  <section>
+    <h3 style="color:#a8edea;">SaaS — Ventajas y Desventajas</h3>
+    <div style="display:flex; gap:20px;">
+      <div style="flex:1; background:#0d1b0d; border:1px solid #2d6a2d; border-radius:8px; padding:15px;">
+        <h4 style="color:#4caf50; margin-top:0;">✅ Ventajas</h4>
+        <ul style="color:#ccc; font-size:0.78em; line-height:1.8; padding-left:18px;">
+          <li>Lista para usar de inmediato</li>
+          <li>Sin mantenimiento ni actualizaciones</li>
+          <li>Accesible desde cualquier dispositivo</li>
+          <li>Bajo costo de entrada</li>
+        </ul>
+      </div>
+      <div style="flex:1; background:#1b0d0d; border:1px solid #6a2d2d; border-radius:8px; padding:15px;">
+        <h4 style="color:#f44336; margin-top:0;">❌ Desventajas</h4>
+        <ul style="color:#ccc; font-size:0.78em; line-height:1.8; padding-left:18px;">
+          <li>Mínimo control y personalización</li>
+          <li>Privacidad de datos en terceros</li>
+          <li>Dependencia de internet</li>
+          <li>Costos acumulativos a largo plazo</li>
+        </ul>
+      </div>
+    </div>
+    <div style="background:#1a0d2a; border-radius:8px; padding:12px; margin-top:15px;">
+      <p style="color:#c9b8e0; font-size:0.78em; margin:0;"><strong style="color:#a8edea;">📌 Casos de uso:</strong> Correo empresarial, gestión de proyectos, CRM, colaboración en equipo, videoconferencias.</p>
+      <p style="color:#c9b8e0; font-size:0.78em; margin:8px 0 0 0;"><strong style="color:#a8edea;">💡 Ejemplos:</strong> Gmail/Google Workspace, Microsoft 365, Zoom, Salesforce, Slack, Dropbox, Notion.</p>
+    </div>
+  </section>
+</section>
+
+<!-- ================================ -->
+<!-- SLIDE: Serverless / FaaS -->
+<!-- ================================ -->
+<section data-background-color="#1a0f00">
+  <section>
+    <div style="display:flex; align-items:center; gap:30px; justify-content:center;">
+      <div style="font-size:5em;">⚡</div>
+      <div>
+        <h2 style="color:#ff9f43; margin:0; font-size:1.8em;">Serverless / FaaS</h2>
+        <p style="color:#888; margin:5px 0 0 0; font-style:italic;">Function as a Service</p>
+        <p style="color:#666; margin:3px 0 0 0; font-size:0.8em;">"Pagas solo por cada rebanada que te sirven"</p>
+      </div>
+    </div>
+    <hr style="border-color:#ff9f43; width:50%; margin:20px auto;">
+    <p style="color:#ccc; font-size:0.85em; line-height:1.7; text-align:center; max-width:700px; margin:0 auto;">
+      Modelo donde ejecutas <strong style="color:#ff9f43;">funciones individuales</strong> sin preocuparte 
+      por servidores. Escala automáticamente a cero cuando no se usa.
+    </p>
+    <p style="color:#ff9f43; font-size:0.8em; margin-top:15px; text-align:center;">⬇️ Navega para ver detalles</p>
+  </section>
+  <section>
+    <h3 style="color:#ff9f43;">Serverless — Ventajas y Desventajas</h3>
+    <div style="display:flex; gap:20px;">
+      <div style="flex:1; background:#0d1b0d; border:1px solid #2d6a2d; border-radius:8px; padding:15px;">
+        <h4 style="color:#4caf50; margin-top:0;">✅ Ventajas</h4>
+        <ul style="color:#ccc; font-size:0.78em; line-height:1.8; padding-left:18px;">
+          <li>Pago exacto por ejecución</li>
+          <li>Auto-escalado instantáneo</li>
+          <li>Sin gestión de servidores</li>
+          <li>Ideal para cargas de trabajo variables</li>
+        </ul>
+      </div>
+      <div style="flex:1; background:#1b0d0d; border:1px solid #6a2d2d; border-radius:8px; padding:15px;">
+        <h4 style="color:#f44336; margin-top:0;">❌ Desventajas</h4>
+        <ul style="color:#ccc; font-size:0.78em; line-height:1.8; padding-left:18px;">
+          <li>Cold starts (latencia inicial)</li>
+          <li>Límite en tiempo de ejecución</li>
+          <li>Debug y monitoreo complejo</li>
+          <li>Vendor lock-in fuerte</li>
+        </ul>
+      </div>
+    </div>
+    <div style="background:#2a1a0d; border-radius:8px; padding:12px; margin-top:15px;">
+      <p style="color:#e0c89e; font-size:0.78em; margin:0;"><strong style="color:#ff9f43;">📌 Casos de uso:</strong> Procesamiento de eventos, backends de APIs, automatización, notificaciones push, pipelines de datos.</p>
+      <p style="color:#e0c89e; font-size:0.78em; margin:8px 0 0 0;"><strong style="color:#ff9f43;">💡 Ejemplos:</strong> AWS Lambda, Google Cloud Functions, Azure Functions, Cloudflare Workers, Vercel Functions.</p>
+    </div>
+  </section>
+</section>
+
+<!-- ================================ -->
+<!-- SLIDE: Comparativa Visual -->
+<!-- ================================ -->
+<section data-background-color="#0d0d0d">
+  <h2 style="color:#ff6b35; font-size:1.4em; margin-bottom:20px;">📊 Comparativa: Responsabilidad de Gestión</h2>
+  <div style="font-size:0.72em;">
+    <table style="width:100%; border-collapse:collapse;">
+      <thead>
+        <tr style="background:#222;">
+          <th style="padding:8px; color:#ff6b35; text-align:left; border-bottom:2px solid #ff6b35;">Capa</th>
+          <th style="padding:8px; color:#c3cfe2; text-align:center; border-bottom:2px solid #ff6b35;">On-Prem</th>
+          <th style="padding:8px; color:#ffd700; text-align:center; border-bottom:2px solid #ff6b35;">IaaS</th>
+          <th style="padding:8px; color:#4ecdc4; text-align:center; border-bottom:2px solid #ff6b35;">PaaS</th>
+          <th style="padding:8px; color:#a8edea; text-align:center; border-bottom:2px solid #ff6b35;">SaaS</th>
+          <th style="padding:8px; color:#ff9f43; text-align:center; border-bottom:2px solid #ff6b35;">Serverless</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background:#1a1a1a; color:#bbb;">
+          <td style="padding:7px;">Aplicaciones</td>
+          <td style="padding:7px; text-align:center;">👤</td>
+          <td style="padding:7px; text-align:center;">👤</td>
+          <td style="padding:7px; text-align:center;">👤</td>
+          <td style="padding:7px; text-align:center; color:#4caf50;">☁️</td>
+          <td style="padding:7px; text-align:center;">👤</td>
+        </tr>
+        <tr style="background:#222; color:#bbb;">
+          <td style="padding:7px;">Datos</td>
+          <td style="padding:7px; text-align:center;">👤</td>
+          <td style="padding:7px; text-align:center;">👤</td>
+          <td style="padding:7px; text-align:center;">👤</td>
+          <td style="padding:7px; text-align:center; color:#4caf50;">☁️</td>
+          <td style="padding:7px; text-align:center;">👤</td>
+        </tr>
+        <tr style="background:#1a1a1a; color:#bbb;">
+          <td style="padding:7px;">Runtime / Middleware</td>
+          <td style="padding:7px; text-align:center;">👤</td>
+          <td style="padding:7px; text-align:center;">👤</td>
+          <td style="padding:7px; text-align:center; color:#4caf50;">☁️</td>
+          <td style="padding:7px; text-align:center; color:#4caf50;">☁️</td>
+          <td style="padding:7px; text-align:center; color:#4caf50;">☁️</td>
+        </tr>
+        <tr style="background:#222; color:#bbb;">
+          <td style="padding:7px;">Sistema Operativo</td>
+          <td style="padding:7px; text-align:center;">👤</td>
+          <td style="padding:7px; text-align:center;">👤</td>
+          <td style="padding:7px; text-align:center; color:#4caf50;">☁️</td>
+          <td style="padding:7px; text-align:center; color:#4caf50;">☁️</td>
+          <td style="padding:7px; text-align:center; color:#4caf50;">☁️</td>
+        </tr>
+        <tr style="background:#1a1a1a; color:#bbb;">
+          <td style="padding:7px;">Virtualización / Servidores</td>
+          <td style="padding:7px; text-align:center;">👤</td>
+          <td style="padding:7px; text-align:center; color:#4caf50;">☁️</td>
+          <td style="padding:7px; text-align:center; color:#4caf50;">☁️</td>
+          <td style="padding:7px; text-align:center; color:#4caf50;">☁️</td>
+          <td style="padding:7px; text-align:center; color:#4caf50;">☁️</td>
+        </tr>
+        <tr style="background:#222; color:#bbb;">
+          <td style="padding:7px;">Red / Almacenamiento</td>
+          <td style="padding:7px; text-align:center;">👤</td>
+          <td style="padding:7px; text-align:center; color:#4caf50;">☁️</td>
+          <td style="padding:7px; text-align:center; color:#4caf50;">☁️</td>
+          <td style="padding:7px; text-align:center; color:#4caf50;">☁️</td>
+          <td style="padding:7px; text-align:center; color:#4caf50;">☁️</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="color:#666; font-size:0.65em; margin-top:10px;">👤 = Usuario gestiona · ☁️ = Proveedor gestiona</p>
+</section>
+
+<!-- ================================ -->
+<!-- SLIDE: ¿Cuál elegir? -->
+<!-- ================================ -->
+<section data-background-color="#111">
+  <h2 style="color:#ff6b35;">🤔 ¿Cuál modelo elegir?</h2>
+  <div style="display:grid; grid-template-columns: 1fr 1fr; gap:12px; font-size:0.78em;">
+    <div style="background:#1a1a2e; border-radius:8px; padding:15px; border-top:3px solid #c3cfe2;">
+      <strong style="color:#c3cfe2;">🏠 On-Premises</strong>
+      <p style="color:#aaa; margin:8px 0 0 0;">Cuando requieres control absoluto y tienes regulaciones estrictas de datos.</p>
+    </div>
+    <div style="background:#1a2e1a; border-radius:8px; padding:15px; border-top:3px solid #ffd700;">
+      <strong style="color:#ffd700;">🖥️ IaaS</strong>
+      <p style="color:#aaa; margin:8px 0 0 0;">Cuando necesitas flexibilidad para configurar tu propio entorno de SO.</p>
+    </div>
+    <div style="background:#0d1a2e; border-radius:8px; padding:15px; border-top:3px solid #4ecdc4;">
+      <strong style="color:#4ecdc4;">⚙️ PaaS</strong>
+      <p style="color:#aaa; margin:8px 0 0 0;">Cuando quieres enfocarte en desarrollar sin gestionar infraestructura.</p>
+    </div>
+    <div style="background:#2e0d2e; border-radius:8px; padding:15px; border-top:3px solid #a8edea;">
+      <strong style="color:#a8edea;">☁️ SaaS</strong>
+      <p style="color:#aaa; margin:8px 0 0 0;">Cuando necesitas herramientas listas para usar con mínima configuración.</p>
+    </div>
+  </div>
+  <div style="background:#2a1a0d; border-radius:8px; padding:12px; margin-top:12px; border-top:3px solid #ff9f43;">
+    <strong style="color:#ff9f43;">⚡ Serverless:</strong>
+    <span style="color:#aaa; font-size:0.78em;"> Cuando tienes cargas de trabajo evento-driven o intermitentes y quieres pagar solo por uso exacto.</span>
+  </div>
+</section>
+
+<!-- ================================ -->
+<!-- SLIDE: Conclusión -->
+<!-- ================================ -->
+<section data-background-color="#1a0a00">
+  <div style="text-align:center;">
+    <div style="font-size:3em; margin-bottom:10px;">🍕☁️</div>
+    <h2 style="color:#ff6b35; font-size:1.8em; margin-bottom:10px;">Conclusión</h2>
+    <p style="color:#ddd; font-size:0.9em; line-height:1.8; max-width:700px; margin:0 auto 20px auto;">
+      No existe un modelo único ideal. La elección depende del 
+      <strong style="color:#ffd700;">nivel de control</strong> que necesitas, 
+      tu <strong style="color:#ffd700;">presupuesto</strong>, la 
+      <strong style="color:#ffd700;">velocidad de desarrollo</strong> requerida 
+      y las <strong style="color:#ffd700;">regulaciones</strong> de tu industria.
+    </p>
+    <div style="display:flex; justify-content:center; gap:20px; flex-wrap:wrap; font-size:0.8em;">
+      <span style="color:#c3cfe2;">🏠 On-Premises</span>
+      <span style="color:#888;">→</span>
+      <span style="color:#ffd700;">🖥️ IaaS</span>
+      <span style="color:#888;">→</span>
+      <span style="color:#4ecdc4;">⚙️ PaaS</span>
+      <span style="color:#888;">→</span>
+      <span style="color:#a8edea;">☁️ SaaS</span>
+      <span style="color:#888;">→</span>
+      <span style="color:#ff9f43;">⚡ Serverless</span>
+    </div>
+    <p style="color:#888; font-size:0.7em; margin-top:20px; font-style:italic;">
+      Más control ← · → Menos gestión
+    </p>
+    <hr style="border-color:#ff6b35; width:40%; margin:20px auto;">
+    <p style="color:#666; font-size:0.7em;">
+      Cloud Data Processing · Universidad del Caribe · Tarea #997
+    </p>
+  </div>
+</section>
